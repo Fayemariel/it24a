@@ -134,6 +134,11 @@
                 alert(error.message);
             }
         }
+        // Map Click
+
+        map.on('click', e => {
+            getWeatherByCoordinates(e.latlng.lat, e.latlng.lng);
+        });
 
     </script>
 </body>
